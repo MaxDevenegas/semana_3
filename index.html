@@ -1,0 +1,53 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ficha Médica</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<h1>Ficha Médica</h1>
+<form id="fichaForm">
+<input type="text" id="rut" placeholder="RUT" required />
+<input type="text" id="nombres" placeholder="Nombres" required />
+<input type="text" id="apellidos" placeholder="Apellidos" required />
+<input type="text" id="direccion" placeholder="Dirección" required />
+<input type="text" id="ciudad" placeholder="Ciudad" required />
+<input type="tel" id="telefono" placeholder="Teléfono" required />
+<input type="email" id="email" placeholder="Email" required />
+<input type="date" id="fecha" placeholder="Fecha de Nacimiento" required />
+<select id="estado" required>
+<option value="">Estado Civil</option>
+<option value="Soltero">Soltero</option>
+<option value="Casado">Casado</option>
+<option value="Viudo">Viudo</option>
+<option value="Divorciado">Divorciado</option>
+</select>
+<textarea id="comentarios" placeholder="Comentarios"></textarea>
+<div class="buttons">
+<button type="button" onclick="guardarRegistro()">Guardar</button>
+<button type="reset">Limpiar</button>
+<button type="button" onclick="cerrarFormulario()">Cerrar</button>
+</div>
+</form>
+
+
+<div class="search">
+<input type="text" id="buscarApellido" placeholder="Buscar por Apellido" />
+<button onclick="buscarPorApellido()">Buscar</button>
+</div>
+
+
+<table id="tablaRegistros">
+<thead>
+<tr>
+<th>RUT</th><th>Nombres</th><th>Apellidos</th><th>Ciudad</th><th>Email</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+
+
+<script src="script.js"></script>
+</body>
+</html>
